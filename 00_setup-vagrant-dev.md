@@ -29,6 +29,7 @@
 
 \# run initial migration (install database tables)
 
+    cp tweetaggregator/settings.py.example tweetaggregator/settings.py
     python manage.py migrate
 
 \# Collect static files
@@ -44,6 +45,11 @@
 \# Enable Django crontab jobs (hourly tweet crawl)
 
     python manage.py crontab add
+
+\# Enter Twitter API dev tokens
+
+    vi tweetaggregator/settings.py
+    # Enter values at bottom
 
 \# Test by running the development server
 
