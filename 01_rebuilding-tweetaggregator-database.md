@@ -1,4 +1,4 @@
-\# Rebuilding Open-DiMS database from scratch (must have geolevels database prepared from previous step):
+\# Rebuilding Tweet Aggregator database from scratch:
 
     \# on host git bash shell
     git pull origin master # pull the latest commit that requires rebuilding db
